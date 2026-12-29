@@ -34,3 +34,4 @@ Fetch `https://oathbreaker.ai/v1/models` (no key required) for live model IDs, c
 - **Long agent sessions at low cost:** `oathbreaker-deepseek-v4.1-flash-1214` (monthly plans include daily free usage up to about $1/day)
 - **Background & bulk work:** `oathbreaker-glm-5.3-flash`
 - **Lowest-cost quick tasks:** `oathbreaker-qwen4-35b-a3b`
+- **Knowledge work & frontend code at the lowest price:** `oathbreaker-hy4.1-flash`
