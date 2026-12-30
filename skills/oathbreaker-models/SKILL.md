@@ -1,6 +1,6 @@
 ---
 name: oathbreaker-models
-description: Select, configure, and call Oathbreaker AI uncensored (abliterated) models via OpenAI SDK, Anthropic SDK, or curl. Use when choosing between GLM-5.4, GLM-5.3, Kimi K3.1 Pro, DeepSeek V4.1 Flash 1214, Qwen4, and Hy4.1 Flash, checking live pricing and context windows, configuring prompt caching or image input, or integrating the Oathbreaker API into an app or agent.
+description: Select, configure, and call Oathbreaker AI uncensored (abliterated) models via OpenAI SDK, Anthropic SDK, or curl. Use when choosing between GLM-5.4, GLM-5.3, Kimi K3.1 Pro, DeepSeek V4.1 Flash 1214, Qwen4, Hy4.1 Flash, and Muse Glimmer 1.5, checking live pricing and context windows, configuring prompt caching or image input, or integrating the Oathbreaker API into an app or agent.
 ---
 
 # Choose and Call Oathbreaker AI Models
@@ -35,6 +35,7 @@ All three wire formats work on the same API key (`OATHBREAKER_API_KEY`):
 | Background edits & bulk subagent work | `oathbreaker-glm-5.3-flash` | 1M context window, text + image input |
 | High-volume lightweight tasks | `oathbreaker-qwen4-35b-a3b` | 524K context window, text + image input |
 | Everyday knowledge work & frontend code at the lowest price | `oathbreaker-hy4.1-flash` | 356K context window, text input, reasons before every answer |
+| Agent loops & coding at the lowest price | `oathbreaker-muse-glimmer-1.5` | 131K context window, text and image input, reasons before every answer |
 
 Verify exact current `context_length`, `max_output_tokens`, `pricing`, and `architecture.input_modalities` from `GET https://oathbreaker.ai/v1/models`.
 

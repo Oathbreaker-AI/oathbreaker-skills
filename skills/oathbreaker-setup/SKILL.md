@@ -35,3 +35,4 @@ Fetch `https://oathbreaker.ai/v1/models` (no key required) for live model IDs, c
 - **Background & bulk work:** `oathbreaker-glm-5.3-flash`
 - **Lowest-cost quick tasks:** `oathbreaker-qwen4-35b-a3b`
 - **Knowledge work & frontend code at the lowest price:** `oathbreaker-hy4.1-flash`
+- **Agent loops & coding at the lowest price:** `oathbreaker-muse-glimmer-1.5` (in Claude Code, also set `CLAUDE_CODE_AUTO_COMPACT_WINDOW=100000`)
